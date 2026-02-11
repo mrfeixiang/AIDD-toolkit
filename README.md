@@ -6,6 +6,9 @@ A comprehensive collection of AI tools and resources to streamline drug discover
 
 ## Table of Contents
 - [Overview](#overview)
+- [Comprehensive Chemical Databases & Resources](#comprehensive-chemical-databases--resources)
+- [Benchmarking & Evaluation Platforms](#benchmarking--evaluation-platforms)
+- [Educational Resources & Tutorials](#educational-resources--tutorials)
 - [Literature Search & Analysis](#literature-search--analysis)
 - [Journal Study & Translation](#journal-study--translation)
 - [Molecular Docking & Virtual HTS](#molecular-docking--virtual-hts)
@@ -19,6 +22,65 @@ A comprehensive collection of AI tools and resources to streamline drug discover
 ## Overview
 
 This repository serves as a curated hub of AI-powered tools designed to enhance productivity across the entire drug discovery pipeline. From initial literature searches to final manuscript preparation, these resources aim to streamline workflows and overcome common challenges in pharmaceutical research.
+
+## Comprehensive Chemical Databases & Resources
+
+Essential databases providing access to chemical structures, bioactivity data, and drug-like properties for AI-driven drug discovery.
+
+| Database | Description | Scale | Link | Access |
+|----------|-------------|-------|------|--------|
+| Therapeutic Data Commons (TDC) | Unified platform with 1,000+ multimodal datasets, 22 learning tasks, and 29 public leaderboards spanning the entire drug discovery pipeline | 85M+ cells, 66+ datasets | [Website](https://tdcommons.ai/) / [GitHub](https://github.com/mims-harvard/TDC) | Free |
+| ChEMBL | Manually curated database of bioactive molecules with drug-like properties, including 2D structures, activity data, and targets | 2.4M+ compounds, 20M+ activity records | [Website](https://www.ebi.ac.uk/chembl/) | Free |
+| ZINC20 | Ultra-large scale database of commercially available compounds for virtual screening | 120M+ purchasable compounds, 37B+ for synthesis | [Website](https://zinc20.docking.org/) | Free |
+| PubChem | Comprehensive chemical information database with bioassay results maintained by NCBI | 110M+ compounds, 1.3M+ bioassays | [Website](https://pubchem.ncbi.nlm.nih.gov/) | Free |
+| BindingDB | Database of measured binding affinities for protein-ligand complexes | 2.9M+ binding data, 9,000+ protein targets | [Website](https://www.bindingdb.org/) | Free |
+| DrugBank | Comprehensive drug and drug target database combining pharmaceutical and pharmacological data | 17,000+ drug entries | [Website](https://go.drugbank.com/) | Free/Paid |
+
+### Key Features
+
+- **TDC** provides AI-ready datasets with pre-calculated embeddings, standardized splits, and 17 molecule generation oracles
+- **ChEMBL** offers curated bioactivity data ideal for training ML models with quality-controlled annotations
+- **ZINC20** enables billion-scale virtual screening with make-on-demand synthesis partners
+- **PubChem** integrates with NCBI resources and provides extensive bioassay data for hit identification
+
+## Benchmarking & Evaluation Platforms
+
+Standardized benchmarks and toolkits for evaluating AI models in drug discovery applications.
+
+| Platform | Description | Components | Link | Access |
+|----------|-------------|------------|------|--------|
+| MoleculeNet | Large-scale benchmark for molecular machine learning with standardized datasets and metrics | 700K+ compounds across quantum mechanics, physical chemistry, biophysics, and physiology tasks | [DeepChem](https://deepchem.io/) / [Paper](https://pubs.rsc.org/en/content/articlelanding/2018/sc/c7sc02664a) | Free |
+| DeepChem | Open-source toolkit for deep learning in drug discovery with MoleculeNet integration | Multiple featurizers, ML algorithms, and dataset loaders | [Website](https://deepchem.io/) / [GitHub](https://github.com/deepchem/deepchem) | Free |
+| Open Drug Discovery Toolkit (ODDT) | Modular toolkit for cheminformatics and molecular modeling in Python | ML scoring functions (RF-Score, NNScore), docking tools, molecular descriptors | [GitHub](https://github.com/oddt/oddt) / [Docs](https://oddt.readthedocs.io/) | Free |
+| Deep Docking | AI-enabled platform for ultra-large scale virtual screening with 100x acceleration | Iterative docking with ML prediction, handles billions of compounds | [Paper](https://www.nature.com/articles/s41596-021-00659-2) | Free (protocol) |
+
+### Benchmark Categories
+
+- **Quantum Mechanics**: QM7, QM7b, QM8, QM9 datasets for molecular property prediction
+- **Physical Chemistry**: ESOL (solubility), FreeSolv (solvation), Lipophilicity
+- **Biophysics**: BACE, BBBP (blood-brain barrier), HIV, MUV (maximum unbiased validation)
+- **Physiology**: Tox21, ToxCast, SIDER, ClinTox for toxicity and adverse effects prediction
+
+## Educational Resources & Tutorials
+
+Comprehensive courses, tutorials, and learning materials for AI in drug discovery.
+
+| Resource | Type | Description | Link | Cost |
+|----------|------|-------------|------|------|
+| EMBL-EBI Machine Learning in Drug Discovery | Online Course | Practical introduction to ML for scientists with no previous experience | [Website](https://www.ebi.ac.uk/training/online/courses/machine-learning-drug-discovery/) | Free |
+| NPTEL AI in Drug Discovery | 12-week Course | Comprehensive course from foundations to generative AI for drug design, includes hands-on tutorials | [NPTEL](https://onlinecourses.nptel.ac.in/noc25_ch96/) | Free |
+| DeepChem Tutorials | Interactive Notebooks | Step-by-step tutorials on molecular ML, covering featurization, models, and MoleculeNet benchmarks | [Website](https://deepchem.io/tutorials/) | Free |
+| Cambridge CamCID | Professional Certificate | 4-module program on AI in drug discovery and development for industry professionals | [Website](https://camcid.org/aidd/) | Paid |
+| Coursera Drug Discovery | Online Courses | Multiple courses including capstone projects on identifying drug targets | [Coursera](https://www.coursera.org/courses?query=drug+discovery) | Free/Paid |
+| University of Liverpool MSc | Degree Program | MSc in Drug Discovery with Artificial Intelligence, taught by world-leading departments | [University](https://www.liverpool.ac.uk/courses/drug-discovery-with-artificial-intelligence-msc) | Paid |
+
+### Learning Paths
+
+**Beginners**: Start with EMBL-EBI or DeepChem tutorials to understand ML fundamentals in drug discovery context
+
+**Intermediate**: Progress to NPTEL course for comprehensive coverage of AI techniques including generative models
+
+**Advanced**: Pursue professional certificates or degree programs for in-depth specialization
 
 ## Literature Search & Analysis
 
